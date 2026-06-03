@@ -1,0 +1,4 @@
+### GET request to example server
+
+DELETE http://localhost:4000/patients/2f01b28a-b78f-4a26-bf57-c215f14a8071
+###
