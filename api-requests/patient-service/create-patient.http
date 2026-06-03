@@ -1,0 +1,13 @@
+### Creating a patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "address": "bXJH,B",
+  "dateOfBirth": "2010-03-03",
+  "email": " ",
+  "name": "ajhdha",
+  "registeredDate": "2026-03-03"
+}
+
+###
