@@ -1,0 +1,10 @@
+### HTTP request to test create billing account of billing service
+GRPC localhost:9001/BillingService/CreateBillingAccount
+
+{
+  "patientId" : "12637",
+  "name" : "hydh",
+  "email" : "wjhb"
+}
+
+###

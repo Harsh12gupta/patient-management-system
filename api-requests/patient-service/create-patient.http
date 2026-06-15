@@ -5,7 +5,7 @@ Content-Type: application/json
 {
   "address": "jbdak",
   "dateOfBirth": "2010-03-03",
-  "email": "testh@gmail.com",
+  "email": "kafka_test9@gmail.com",
   "name": "harsh",
   "registeredDate": "2026-03-03"
 }
